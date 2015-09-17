@@ -8,11 +8,11 @@ As a starter, Vagrant provisions the VMs and bootstraps a basic installation (pu
 
 Anyway, currently the project allows you automatically to:
 
-    Vagrant pops the VMs with Puppet agents
-    Bootstap installation of Puppet master
-    Feed Puppet-master with modules and manifests for itself
-    Puppet-master configures itself
-    Puppet configures all machines
+* Vagrant pops the VMs with Puppet agents
+* Bootstap installation of Puppet master
+* Feed Puppet-master with modules and manifests for itself
+* Puppet-master configures itself
+* Puppet configures all machines
 
 Then Jenkins, GitLab, Rundeck, Mesos, Docker, Elasticsearch, Logstash, Kibana and Puppet are ready!
 
